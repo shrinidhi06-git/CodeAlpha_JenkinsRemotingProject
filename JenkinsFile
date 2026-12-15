@@ -1,0 +1,15 @@
+
+pipeline {
+    agent { label 'python-agent' }
+
+    stages {
+        stage('Remote Build Test') {
+            steps {
+                echo 'Jenkins Remoting is working!'
+                echo 'Running on Agent 1'
+                bat 'hostname'
+                bat 'java -version'
+            }
+        }
+    }
+}
